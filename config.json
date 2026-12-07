@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "whelk-io/maven-settings-xml-action",
+    "synced_tag": "v22",
+    "synced_commit": "9dc09b23833fa9aa7f27b63db287951856f3433d",
+    "archived": true
+  }
+}
